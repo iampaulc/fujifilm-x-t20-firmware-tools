@@ -1,0 +1,30 @@
+{
+  "model": "X-T20",
+  "slug": "x-t20",
+  "processor": "Unknown",
+  "file": "FWUP0013.DAT",
+  "version": "2.17",
+  "kind": 4,
+  "status": "CFW-FULL",
+  "sha256": "b37faf524e6e2c72410e615a48feff05d6d2236f73f5cc6027c25863d7d48fad",
+  "streams": [
+    {
+      "file": "stream_00_0x23025c.bin",
+      "offsetHex": "0x23025c",
+      "wordBits": 32,
+      "baseHex": "0xb51000",
+      "entryHex": "0xceb018",
+      "gzName": "stream_00_0x23025c.c.gz",
+      "funcs": 1
+    },
+    {
+      "file": "stream_01_0x43025c.bin",
+      "offsetHex": "0x43025c",
+      "wordBits": 32,
+      "baseHex": "0x1384000",
+      "entryHex": "0x138ad58",
+      "gzName": "stream_01_0x43025c.c.gz",
+      "funcs": 1
+    }
+  ]
+}
